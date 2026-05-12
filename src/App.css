@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6fb;
+  color: #172033;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  color: white;
+  padding: 70px 20px;
+}
+
+.hero-content {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tag {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 48px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.subtitle {
+  max-width: 720px;
+  margin-top: 20px;
+  font-size: 19px;
+  line-height: 1.7;
+  color: #dbeafe;
+}
+
+.student-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.student-info span {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 34px 20px;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #0f172a;
+  font-size: 25px;
+}
+
+.card p {
+  color: #475569;
+  line-height: 1.75;
+  font-size: 16px;
+}
+
+.dark-card {
+  background: #0f172a;
+  color: white;
+}
+
+.dark-card h2 {
+  color: white;
+}
+
+.dark-card p {
+  color: #cbd5e1;
+}
+
+.table-list {
+  padding-left: 0;
+  list-style: none;
+  margin-bottom: 0;
+}
+
+.table-list li {
+  background: #f1f5f9;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.section-title {
+  font-size: 32px;
+  margin: 0 0 22px;
+  color: #0f172a;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.process-item {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+}
+
+.process-item span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  color: #1d4ed8;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.process-item p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.visual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.visual-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.visual-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #0f172a;
+  color: white;
+  padding: 18px 20px;
+}
+
+.visual-header span {
+  background: #2563eb;
+  color: white;
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.visual-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.visual-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background: #f8fafc;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.visual-body {
+  padding: 22px;
+}
+
+.visual-body p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.7;
+}
+
+.footer {
+  text-align: center;
+  background: white;
+  color: #64748b;
+  padding: 24px 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+@media (max-width: 900px) {
+  h1 {
+    font-size: 38px;
+  }
+
+  .intro-grid,
+  .result-grid,
+  .visual-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 50px 18px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .visual-card img {
+    height: 230px;
+  }
+}
